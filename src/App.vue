@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Analytics } from '@vercel/analytics/vue';
 import { onBeforeUnmount, ref, watch } from 'vue'
 import BuildMenu from './components/BuildMenu.vue'
 import EventModal from './components/EventModal.vue'
@@ -63,6 +64,7 @@ onBeforeUnmount(stopAuto)
 
 <template>
   <div class="app">
+    <Analytics />
     <ResourceBar />
     <main class="main">
       <section class="board">
